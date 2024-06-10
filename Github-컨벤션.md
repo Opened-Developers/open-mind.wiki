@@ -8,17 +8,17 @@ Open Mind의 Branch 는 다음과 같은 형태로 작성하여야 합니다.
 - `dev` (default): 개발 서버를 배포하는 브랜치로, 기능 개발 및 버그 픽스가 완료된 코드가 Merge 되는 Target Branch 입니다.
 
 ### Temporary Branch
--  `feat/#{issue_number}`: 기능 개발 브랜치, 기능 개발을 위한 브랜치로, `main` 브랜치로부터 분기되어 개발이 진행되며, 완료 시 `main` 브랜치로 Merge 됩니다.
+-  `feat/#{issue_number}`: 기능 개발 브랜치, 기능 개발을 위한 브랜치로, `dev` 브랜치로부터 분기되어 개발이 진행되며, 완료 시 `dev` 브랜치로 Merge 됩니다.
   - Merge 후에는 해당 브랜치를 삭제합니다.
-- `fix/#{issue_number}`: 버그 픽스 브랜치, 버그 픽스를 위한 브랜치로, `main` 브랜치로부터 분기되어 개발이 진행되며, 완료 시 `main` 브랜치로 Merge 됩니다.
+- `fix/#{issue_number}`: 버그 픽스 브랜치, 버그 픽스를 위한 브랜치로, `dev` 브랜치로부터 분기되어 개발이 진행되며, 완료 시 `dev` 브랜치로 Merge 됩니다.
   - Merge 후에는 해당 브랜치를 삭제합니다.
-- `docs/#{issue_number}`: 문서 작성 브랜치, 문서 작성을 위한 브랜치로, `main` 브랜치로부터 분기되어 개발이 진행되며, 완료 시 `main` 브랜치로 Merge 됩니다.
+- `docs/#{issue_number}`: 문서 작성 브랜치, 문서 작성을 위한 브랜치로, `dev` 브랜치로부터 분기되어 개발이 진행되며, 완료 시 `dev` 브랜치로 Merge 됩니다.
   - Merge 후에는 해당 브랜치를 삭제합니다.
-- `refactor/#{issue_number}`: 리팩토링 브랜치, 리팩토링을 위한 브랜치로, `main` 브랜치로부터 분기되어 개발이 진행되며, 완료 시 `main` 브랜치로 Merge 됩니다.
+- `refactor/#{issue_number}`: 리팩토링 브랜치, 리팩토링을 위한 브랜치로, `dev` 브랜치로부터 분기되어 개발이 진행되며, 완료 시 `dev` 브랜치로 Merge 됩니다.
   - Merge 후에는 해당 브랜치를 삭제합니다.
-- `chore/#{issue_number}`: 기타 작업 브랜치, 기타 작업을 위한 브랜치로, `main` 브랜치로부터 분기되어 개발이 진행되며, 완료 시 `main` 브랜치로 Merge 됩니다.
+- `chore/#{issue_number}`: 기타 작업 브랜치, 기타 작업을 위한 브랜치로, `dev` 브랜치로부터 분기되어 개발이 진행되며, 완료 시 `dev` 브랜치로 Merge 됩니다.
   - Merge 후에는 해당 브랜치를 삭제합니다.
-- `test/#{issue_number}`: 테스트 브랜치, 테스트를 위한 브랜치로, `main` 브랜치로부터 분기되어 개발이 진행되며, 완료 시 `main` 브랜치로 Merge 됩니다.
+- `test/#{issue_number}`: 테스트 브랜치, 테스트를 위한 브랜치로, `dev` 브랜치로부터 분기되어 개발이 진행되며, 완료 시 `dev` 브랜치로 Merge 됩니다.
   - Merge 후에는 해당 브랜치를 삭제합니다.
 
 ## Commit Message Convention
